@@ -73,7 +73,7 @@ biologic_fields = [
         "name": "<I>/mA",
         "unit": "mA",
         "dimension": "I",
-        "description": "average current over the potential step (calculated from I = dQ/dt",
+        "description": "average current over the potential step (calculated from I = dQ/dt)",
     },
     {
         "name": "|Ece|/V",
@@ -91,19 +91,19 @@ biologic_fields = [
         "name": "|Ewe|/V",
         "unit": "V",
         "dimension": "E",
-        "description": "module of Ewe (Note:Impedance related",
+        "description": "module of Ewe (Note:Impedance related)",
     },
     {
         "name": "|I|/A",
         "unit": "A",
         "dimension": "I",
-        "description": "module of I (Note:Impedance related",
+        "description": "module of I (Note:Impedance related)",
     },
     {
         "name": "|Y|/Ohm-1",
         "unit": "S",
         "dimension": "|Y|",
-        "description": "Admittance magnitude (in Ω-1",
+        "description": "Admittance magnitude (in Ω-1)",
     },
     {"name": "|Z|/Ohm", "unit": "Ohm", "dimension": "|Z|", "description": "Phase of Z"},
     {
